@@ -1,0 +1,14 @@
+# Core dependencies
+pandas==2.2.3
+numpy==2.1.2
+
+# Visualization
+plotly==6.3.0
+dash==2.18.2
+
+# Utilities
+colorama==0.4.6
+tqdm==4.66.5
+
+# Optional: for Jupyter notebooks / documentation
+jupyter==1.1.1

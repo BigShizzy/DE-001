@@ -1,0 +1,7 @@
+ DATA CLEANING SUMMARY
+Date: 2025-09-16 09:44:22
+----------------------------------------
+Final rows written      : 613,450
+Total duplicates removed: 0
+Total missing values filled: 1,506,017,297
+Cleaned file            : data/clean/US_stocks_clean.csv
